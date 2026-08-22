@@ -1,6 +1,6 @@
 # How We Built This Site
 
-This intelligent textbook was created in approximately **two days** using Claude Code with custom [skills](https://dmccreary.github.io/claude-skills/) designed specifically for generating educational content. This page documents our process, tools, and lessons learned.
+This intelligent textbook was created in approximately **two days** using Claude Code with custom [skills](https://dmccreary.github.io/ibook-skills/) designed specifically for generating educational content. This page documents our process, tools, and lessons learned.
 
 ## Timeline
 
