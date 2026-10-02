@@ -71,5 +71,8 @@
       "t_settling = 4 * tau_CL"
     ],
     "assumptions": "First-order plant, proportional controller, unit step input at t=1s"
+  },
+  "search": {
+    "showcase": true
   }
 }
