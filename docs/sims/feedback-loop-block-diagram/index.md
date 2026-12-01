@@ -2,9 +2,9 @@
 title: Standard Feedback Control Loop Block Diagram
 description: Interactive block diagram showing signal flow through a closed-loop control system with hover descriptions for each component.
 quality_score: 90
-image: /sims/feedback-loop-block-diagram/feedback-loop-block-diagram.png
-og:image: /sims/feedback-loop-block-diagram/feedback-loop-block-diagram.png
-twitter:image: /sims/feedback-loop-block-diagram/feedback-loop-block-diagram.png
+image: sims/feedback-loop-block-diagram/feedback-loop-block-diagram.png
+og:image: sims/feedback-loop-block-diagram/feedback-loop-block-diagram.png
+twitter:image: sims/feedback-loop-block-diagram/feedback-loop-block-diagram.png
 social:
    cards: false
 ---

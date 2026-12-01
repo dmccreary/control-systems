@@ -2,9 +2,9 @@
 title: Control System Examples in Daily Life
 description: Interactive infographic showing examples of open-loop and closed-loop control systems in everyday products and devices.
 quality_score: 90
-image: /sims/control-system-examples/control-system-examples.png
-og:image: /sims/control-system-examples/control-system-examples.png
-twitter:image: /sims/control-system-examples/control-system-examples.png
+image: sims/control-system-examples/control-system-examples.png
+og:image: sims/control-system-examples/control-system-examples.png
+twitter:image: sims/control-system-examples/control-system-examples.png
 social:
    cards: false
 ---

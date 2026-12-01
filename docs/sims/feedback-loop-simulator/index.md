@@ -2,9 +2,9 @@
 title: Interactive Feedback Loop Simulator
 description: Explore how controller gain K and plant time constant τ affect closed-loop step response, steady-state error, and settling time.
 quality_score: 90
-image: /sims/feedback-loop-simulator/feedback-loop-simulator.png
-og:image: /sims/feedback-loop-simulator/feedback-loop-simulator.png
-twitter:image: /sims/feedback-loop-simulator/feedback-loop-simulator.png
+image: sims/feedback-loop-simulator/feedback-loop-simulator.png
+og:image: sims/feedback-loop-simulator/feedback-loop-simulator.png
+twitter:image: sims/feedback-loop-simulator/feedback-loop-simulator.png
 social:
    cards: false
 ---

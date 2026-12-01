@@ -71,6 +71,10 @@ nav:
     - Learning Graph Viewer: sims/graph-viewer/index.md
     - Open-Loop vs Closed-Loop: sims/open-vs-closed-loop/index.md
 
+  - Stories:
+    - List of Stories: stories/index.md
+    - "MiP: The Robot That Wouldn't Fall": stories/mip/index.md
+
   - Appendix:
     - List of Appendices: appendix/index.md
     - Gyra: appendix/gyra.md
@@ -88,13 +92,14 @@ nav:
     - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
     - Book Metrics: learning-graph/book-metrics.md
     - Chapter Metrics: learning-graph/chapter-metrics.md
-    - Diagram Details: learning-graph/diagram-details.md
-    - Diagram Table: learning-graph/diagram-table.md
     - Quiz Generation Report: learning-graph/quiz-generation-report.md
-  
+
   - Prompts:
     - List of Prompts: prompts/index.md
+    - About Page Prompt: prompts/about.md
     - Generate Chapter Content: prompts/generate-chapter-content.md
+    - Consumer Products Infographic Prompt: prompts/consumer-products-infographic.md
+    - Cruise Control Infographic Prompt: prompts/curse-control-infographic.md
 
   - Feature Checklist: feature-checklist.md
   - FAQ: faq.md
@@ -107,6 +112,8 @@ nav:
 edit_uri: 'blob/main/docs'
 theme:
   name: material
+  custom_dir: overrides
+  variant: classic
   extra_css:
     - styles/custom.css
   logo: img/gyra-cropped.png
@@ -140,6 +147,15 @@ plugins:
       caption_position: bottom
 #  - social
 # - social_override
+
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/session-log.md
 
 markdown_extensions:
   - admonition

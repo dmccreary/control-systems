@@ -1,9 +1,9 @@
 ---
 title: Open-Loop vs Closed-Loop Comparison
 description: Interactive side-by-side comparison demonstrating how feedback control enables superior disturbance rejection compared to open-loop systems.
-image: /sims/open-vs-closed-loop/open-vs-closed-loop.png
-og:image: /sims/open-vs-closed-loop/open-vs-closed-loop.png
-twitter:image: /sims/open-vs-closed-loop/open-vs-closed-loop.png
+image: sims/open-vs-closed-loop/open-vs-closed-loop.png
+og:image: sims/open-vs-closed-loop/open-vs-closed-loop.png
+twitter:image: sims/open-vs-closed-loop/open-vs-closed-loop.png
 quality_score: 85
 social:
    cards: false

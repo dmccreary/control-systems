@@ -1,9 +1,9 @@
 ---
 title: History of Control Systems Timeline
 description: Interactive timeline visualization spanning from ancient water clocks to AI-enhanced control, showing the evolution of control systems across three eras.
-image: /sims/timeline/timeline.png
-og:image: /sims/timeline/timeline.png
-twitter:image: /sims/timeline/timeline.png
+image: sims/timeline/timeline.png
+og:image: sims/timeline/timeline.png
+twitter:image: sims/timeline/timeline.png
 quality_score: 90
 social:
    cards: false

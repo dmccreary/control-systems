@@ -1,8 +1,10 @@
 ---
 title: List of MicroSims for Control Systems
 description: A list of all the interactive MicroSims used in the Control Systems course
-image: /sims/index-screen-image.png
-og:image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
+og:image: sims/index-screen-image.png
+social:
+   cards: false
 hide:
     - toc
 ---
