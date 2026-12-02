@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/control-systems)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fcontrol--systems-blue?logo=github)](https://github.com/dmccreary/control-systems)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/control-systems]
 
 ## Overview
 
-This is an interactive, AI-generated intelligent textbook on **Control Systems** designed for upper-division undergraduate students in Electrical Engineering and related disciplines. Built using MkDocs with the Material theme, it incorporates learning graphs, concept dependencies, interactive MicroSims (p5.js and vis-timeline simulations), and AI-assisted content generation.
+This is an interactive, AI-generated intelligent textbook on **Control Systems** designed for upper-division undergraduate students in Electrical Engineering and related disciplines. Built using MkDocs with the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), it incorporates learning graphs, concept dependencies, interactive MicroSims (p5.js and vis-timeline simulations), and AI-assisted content generation.
 
 The textbook covers classical control theory using mathematically rigorous and conceptually stable techniques—from feedback fundamentals and Laplace transforms to Bode plots, root locus, Nyquist stability, and PID controller design. All content follows Bloom's Taxonomy (2001 revision) for learning outcomes and uses a 300-concept dependency graph to ensure proper prerequisite sequencing.
 
@@ -64,8 +65,9 @@ cd control-systems
 This project uses MkDocs with the Material theme:
 
 ```bash
-pip install mkdocs
+pip install mkdocs         # the established builder
 pip install mkdocs-material
+pip install zensical       # the new one
 ```
 
 ### Build and Serve Locally
@@ -74,6 +76,7 @@ Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
@@ -82,15 +85,14 @@ Build the static site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This will build the site and push it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Repository Structure
 
@@ -176,6 +178,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** - Creative coding library for interactive MicroSims
 - **[vis-timeline](https://visjs.github.io/vis-timeline/)** - Interactive timeline visualizations
 - **[vis-network](https://visjs.org/)** - Network visualization for learning graphs
